@@ -1,4 +1,4 @@
-package com.example.empowerinthenation
+package com.example.empoweringthenation
 
 import android.os.Bundle
 import android.widget.Toast
